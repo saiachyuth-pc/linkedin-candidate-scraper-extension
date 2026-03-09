@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Scraper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>LinkedIn Candidate Scraper</h1>
+      <p class="subtitle">Collected profiles</p>
+    </header>
+
+    <div class="actions">
+      <button id="collectBtn" class="btn btn-primary">Collect current page</button>
+    </div>
+    <div class="actions">
+      <button id="exportBtn" class="btn btn-secondary">Export CSV</button>
+      <button id="clearBtn" class="btn btn-danger">Clear All</button>
+    </div>
+
+    <div id="profileList" class="profile-list">
+      <div id="emptyState" class="empty-state">
+        <span class="empty-icon">👤</span>
+        <p>No profiles collected yet</p>
+        <p class="hint">Visit LinkedIn profiles (linkedin.com/in/username) to collect candidate info</p>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
